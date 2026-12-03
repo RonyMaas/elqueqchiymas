@@ -1,0 +1,186 @@
+.grid1 {
+    grid-template-areas:
+        "header header header"
+        "main main main"
+        "footer footer footer";
+}
+
+.grid1 main {
+    grid-area: main;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.grid1 main h1 {
+    text-align: center;
+    font-family: "Algerian";
+    margin: 10px;
+    font-size: 50px;
+    color: #ff0008;
+}
+
+.info {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+.perfil {
+    width: 30%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 25px;
+}
+
+.perfil img {
+    max-width: 250px;
+    border-radius: 20px;
+}
+
+.info p,
+.info2 p {
+    font-size: 20px;
+    margin: 10px;
+}
+
+.color {
+    color: rgba(255, 255, 255, 0.1);
+    background: linear-gradient(to right, rgb(76, 217, 105), rgb(52, 170, 220), rgb(88, 86, 217), rgb(255, 45, 83), rgb(255, 45, 83), rgb(88, 86, 217), rgb(52, 170, 220), rgb(76, 217, 105));
+    background-size: 400%;
+    -webkit-background-clip: text;
+    background-clip: text;
+    font-weight: 700;
+    font-size: 50px !important;
+    text-align: center;
+    animation: sTransition 8s linear infinite;
+}
+
+@keyframes sTransition {
+    0% {
+        background-position: 0%;
+    }
+
+    100% {
+        background-position: 400%;
+    }
+}
+
+.red {
+    text-align: center;
+}
+
+.red a i {
+    margin-right: 3px;
+}
+
+/* Animacion De Facebook boton de red social */
+.red .face {
+    font-size: 20px;
+    border: 1px solid #3b5998;
+    border-radius: 3px;
+    padding: 1rem 2rem;
+    display: inline-block;
+    user-select: none;
+    color: #3b5998;
+    z-index: 1;
+}
+
+.red .face:hover {
+    color: #fff;
+    position: relative;
+    transition: 1.5s all ease;
+}
+
+.red .face:hover::before {
+    content: "";
+    background-color: #3b5998;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    z-index: -1;
+    animation: bgColorButton 1s ease-in-out;
+}
+
+/* Animacion De Instagram boton de red social */
+
+.red .IG {
+    font-size: 20px;
+    border: 1px solid #e1306c;
+    border-radius: 3px;
+    padding: 1rem 2rem;
+    display: inline-block;
+    user-select: none;
+    color: #e1306c;
+    z-index: 1;
+}
+
+.red .IG:hover {
+    color: #fff;
+    position: relative;
+    transition: 1.5s all ease;
+}
+
+.red .IG:hover::before {
+    content: "";
+    background-color: #e1306c;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    z-index: -1;
+    animation: bgColorButton 1s ease-in-out;
+}
+
+@keyframes bgColorButton {
+    0% {
+        width: 0;
+    }
+
+    100% {
+        width: 100%;
+    }
+}
+
+@media screen and (max-width: 850px) {
+    .info {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    /* Animacion De Facebook boton de red social */
+    .red .face {
+        margin-bottom: 10px;
+    }
+}
+
+@media screen and (max-width: 450px) {
+    .color {
+        font-size: 30px !important;
+    }
+
+    .info p,
+    .info2 p {
+        font-size: 15px;
+        margin: 10px;
+    }
+
+    /* Animacion De Facebook boton de red social */
+    .red .face {
+        font-size: 17px;
+        margin: 10px;
+    }
+
+    /* Animacion De Instagram boton de red social */
+
+    .red .IG {
+        font-size: 17px;
+    }
+}
