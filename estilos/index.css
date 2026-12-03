@@ -58,11 +58,6 @@
     background-color: chocolate;
 }
 
-.grid1 main .frases {
-    width: 100%;
-    margin: 0 20px 20px 20px;
-}
-
 .grid1 main .frases .frase {
     margin: 10px 0;
     padding: 10px;
