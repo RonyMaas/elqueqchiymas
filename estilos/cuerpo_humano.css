@@ -1,25 +1,35 @@
 * {
-	margin: 0;
-	padding: 0;
-	box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.grid1 main {
+    padding: 0 !important;
 }
 
 svg {
-	width: 400px;
-	
+    width: 400px;
 }
 
 .tooltip {
-	position: absolute;
-	background-color: #fff;
-	border: 1px solid #ddd;
-	padding: 10px;
-	border-radius: 5px;
-	box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
-	display: none;
+    position: absolute;
+    background-color: #fff;
+    border: 1px solid #ddd;
+    padding: 10px;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+    display: none;
 }
 
-/*.tooltip p {
-	color: #15f206;
-	font-size: 25px;
-}*/
+@media screen and (max-width: 600px) {
+    svg {
+        width: 300px;
+    }
+}
+
+@media screen and (max-width: 300px) {
+    svg {
+        width: 250px;
+    }
+}

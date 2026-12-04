@@ -33,8 +33,8 @@ body {
     padding: 10px;
     display: flex;
     align-items: center;
-    grid-column: span 3;
     background-color: #25d366;
+    grid-area: header;
 }
 
 .grid1 header nav {
@@ -81,6 +81,7 @@ body {
     width: 100%;
     padding: 15px;
     background-color: #fdff6c;
+    grid-area: main;
 }
 
 .grid1 main h1 {
@@ -110,6 +111,10 @@ body {
 
 .grid1 aside p {
     font-size: 20px;
+}
+
+.grid1 aside .name {
+    text-align: center;
 }
 
 .grid1 footer {
@@ -231,6 +236,7 @@ body {
         top: 0;
         background-color: #da3434;
         cursor: pointer;
+        padding-right: 50px;
     }
 
     .grid1 header .logo {
@@ -300,7 +306,6 @@ body {
 
     .grid1 aside {
         width: 100%;
-        justify-items: center;
         grid-area: aside;
     }
 
