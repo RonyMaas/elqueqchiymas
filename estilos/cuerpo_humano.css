@@ -22,6 +22,12 @@ svg {
     display: none;
 }
 
+@media screen and (max-width: 850px) {
+    .grid1 main {
+        margin-top: 50px;
+    }
+}
+
 @media screen and (max-width: 600px) {
     svg {
         width: 300px;
